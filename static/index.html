@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA - The Tutor of Affan</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- KaTeX -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+  <!-- Marked for markdown -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/responsive.css">
+</head>
+<body class="bg-[#0a0a0f] text-white min-h-screen flex flex-col font-sans">
+  <!-- Header -->
+  <header class="text-center py-6 md:py-8">
+    <h1 class="text-4xl md:text-6xl font-extrabold text-cyan-400 glow-text">⚡ NOVA</h1>
+    <p class="text-amber-400 text-lg md:text-2xl mt-2 tracking-wider">The Tutor of Affan</p>
+  </header>
+
+  <!-- Chat container -->
+  <main class="flex-1 flex flex-col max-w-3xl w-full mx-auto px-4 md:px-6" id="main-container">
+    <div id="chat-box" class="flex-1 overflow-y-auto mb-4 space-y-4 p-2 custom-scrollbar">
+      <!-- Welcome message -->
+      <div class="ai-msg">
+        👋 Hey Affan! I'm NOVA, your Socratic tutor. Ask me anything – math, physics, coding. I'll guide, not just answer.
+      </div>
+    </div>
+
+    <!-- Input area -->
+    <div id="input-area" class="flex items-end gap-2 mb-4">
+      <textarea id="user-input" rows="1" placeholder="Ask NOVA something..." 
+        class="flex-1 bg-[#1a1a24] border border-gray-700 rounded-lg p-3 text-white resize-none focus:outline-none focus:border-cyan-400 transition-colors"
+        style="min-height: 48px; max-height: 150px;"></textarea>
+      <button id="send-btn" 
+        class="bg-cyan-500 hover:bg-cyan-600 text-black font-bold px-5 py-3 rounded-lg transition-colors flex-shrink-0 h-[48px] w-[56px] flex items-center justify-center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+          <path d="M3.478 2.404a.75.75 0 0 0-.926.941l2.432 7.905H13.5a.75.75 0 0 1 0 1.5H4.984l-2.432 7.905a.75.75 0 0 0 .926.94 60.519 60.519 0 0 0 18.445-8.986.75.75 0 0 0 0-1.218A60.517 60.517 0 0 0 3.478 2.404Z"/>
+        </svg>
+      </button>
+      <button id="clear-btn" title="Clear chat" 
+        class="bg-gray-700 hover:bg-gray-600 text-gray-300 px-3 py-3 rounded-lg transition-colors h-[48px] w-[48px] flex items-center justify-center flex-shrink-0">
+        🧹
+      </button>
+    </div>
+
+    <!-- Typing indicator (hidden by default) -->
+    <div id="typing-indicator" class="flex space-x-1 mb-2 ml-2 hidden">
+      <span class="dot bg-cyan-400"></span>
+      <span class="dot bg-cyan-400"></span>
+      <span class="dot bg-cyan-400"></span>
+    </div>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

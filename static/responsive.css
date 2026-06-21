@@ -1,0 +1,73 @@
+/* Tablet */
+@media (max-width: 768px) {
+  #main-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .user-msg, .ai-msg {
+    max-width: 85%;
+    padding: 10px 14px;
+  }
+  h1 {
+    font-size: 2.5rem;
+  }
+  .glow-text {
+    text-shadow: 0 0 6px rgba(0,255,255,0.5);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  /* Fixed input area */
+  #input-area {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #0a0a0f;
+    padding: 8px 12px;
+    z-index: 10;
+    border-top: 1px solid #333;
+  }
+
+  #chat-box {
+    height: calc(100vh - 140px); /* header + input */
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+
+  #main-container {
+    padding-bottom: 0;
+  }
+
+  /* Larger touch targets */
+  #send-btn, #clear-btn {
+    height: 48px;
+    width: 56px; /* #clear-btn already 48px, keep it */
+  }
+  #clear-btn {
+    width: 48px;
+  }
+  #user-input {
+    font-size: 16px; /* prevent iOS zoom */
+    min-height: 48px;
+  }
+
+  /* Bubble adjustments */
+  .user-msg, .ai-msg {
+    max-width: 90%;
+    padding: 10px 12px;
+  }
+  .ai-msg {
+    border-left: none;
+    border-top: 2px solid #06b6d4;
+    box-shadow: none;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+  p.text-amber-400 {
+    font-size: 1rem;
+  }
+}
